@@ -1,0 +1,5 @@
+{
+  "name": "FitGenius AI - Personal Trainer",
+  "description": "Um aplicativo de personal trainer inteligente que gera fichas de treino semanais completas, organizadas por grupos musculares, com séries, repetições e links para vídeos demonstrativos usando IA.",
+  "requestFramePermissions": []
+}
